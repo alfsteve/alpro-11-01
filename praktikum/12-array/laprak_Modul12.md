@@ -223,7 +223,7 @@ func main() {
 ```
 
 ##### Output
-![Screenshot Output Unguided](unguided/output.png)
+![Screenshot Output Unguided](https://github.com/alfsteve/alpro-11-01/blob/main/praktikum/12-array/unguided/perpustakaan/output.png)
 
 #### Deskripsi
 Program ini digunakan untuk mengelola data buku perpustakaan yang terdiri dari kode buku, judul, jumlah peminjaman, dan jumlah halaman. Program menghapus buku dengan jumlah peminjaman di bawah batas yang ditentukan, menghitung total peminjaman buku yang tersisa, serta menentukan buku paling sering dipinjam dengan mempertimbangkan jumlah halaman jika terdapat nilai peminjaman yang sama.

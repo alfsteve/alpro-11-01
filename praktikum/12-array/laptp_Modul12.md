@@ -86,7 +86,7 @@ func main() {
 ```
 
 ##### Output
-![Screenshot Output Unguided](tp/pelamar/output.png)
+![Screenshot Output Unguided](https://github.com/alfsteve/alpro-11-01/blob/main/praktikum/12-array/tp/pelamar/output.png)
 
 #### Deskripsi
 Program ini digunakan untuk mengolah data pelamar kerja berdasarkan nilai tes dan durasi pengerjaan. Program menyalin data pelamar yang memenuhi batas kelulusan ke array kedua, menampilkan daftar pelamar yang lolos, menghitung jumlah pelamar yang lolos, serta menghitung rata-rata durasi pengerjaan mereka.
@@ -164,7 +164,7 @@ func main() {
 ```
 
 ##### Output
-![Screenshot Output Unguided](tp/nama/output.png)
+![Screenshot Output Unguided](https://github.com/alfsteve/alpro-11-01/blob/main/praktikum/12-array/tp/nama/output.png)
 
 #### Deskripsi
 Program ini digunakan untuk mengolah kumpulan nama yang disimpan dalam array dengan melakukan operasi penyisipan nama baru pada posisi tertentu dan penghapusan nama pada posisi tertentu. Program menampilkan data awal, data setelah penyisipan, dan data setelah penghapusan dengan memperhatikan pergeseran elemen array.
